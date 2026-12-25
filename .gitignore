@@ -6,5 +6,9 @@ module3/
 las_files/
 *.laz
 *.copc.laz
-/Users/Elaji/seminar/las_files
+
 *.pptx
+.DS_Store
+.ipynb_checkpoints/
+.polyscope.ini
+imgui.ini
